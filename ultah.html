@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ultah</title>
+
+    <style>
+        
+  @font-face {
+    font-family: 'santa_powerregular';
+    src: url('santa_power-webfont.woff2') format('woff2'),
+         url('santa_power-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+@font-face {
+    font-family: 'alex_brushregular';
+    src: url('alexbrush-regular-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+  }
+         * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            overflow-x: hidden;
+            background:linear-gradient(to right,rgb(13, 84, 62),rgb(19, 88, 60),rgb(7, 103, 80));
+            min-height: 100vh;
+            position: relative;
+        }
+
+        .pesan {
+        
+            margin: 200px auto;
+            text-align: center;
+            
+        }
+        h1 {
+            font-size: 60px;
+            color: white;
+            text-shadow: 0px 7px 9px rgb(43, 25, 48);
+            font-family: 'santa_powerregular';
+            color: rgb(225, 169, 211);
+            animation: fadeInUp 1s ease forwards;
+            transition: all 0.3s ease;
+        }
+
+        #adaPesan {
+            margin-top: 20px;
+        }
+
+        .opnButon {
+            margin-top: 50px;
+            background: linear-gradient(to right,yellow, gold);
+            width: 200px;
+            height: 50px;
+            font-size: 28px;
+            border-radius: 40px;
+            border: 1px black;
+            box-shadow: 0px 3px 8px  gold;
+            font-weight: bold;
+            color: rgb(109, 51, 118);
+            text-shadow: 0px 3px 5px rgb(192, 123, 203);
+            font-family:'alex_brushregular' ;
+            animation: fadeInUp 1s ease  forwards;
+            transition: all 0.3s ease;
+        }
+
+        .opnButon:hover {
+            transform: translate(-6px);
+            box-shadow: 0px 16px 40px rgb(126, 122, 96);
+            cursor: pointer;
+        }
+
+         @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(300px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <!--halaman pertama-->
+    <div class="pesan"> 
+        <h1>HALO ZEN</h1>
+        <h1 id="adaPesan">ADA PESAN BUAT KAMU</h1>
+        <button type="submit" class="opnButon"> Buka Pesan </button>
+    </div>
+
+
+        
+    
+</body>
+
+<script>
+
+    //masuk ke halaman kedua
+    document.querySelector('.opnButon').addEventListener('click', () => {
+        window.location.href = 'login.html'
+    })
+
+
+
+
+
+
+
+
+
+
+
+</script>
+</html>
